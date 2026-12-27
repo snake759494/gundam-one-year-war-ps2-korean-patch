@@ -1,0 +1,26 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-27",
+ "game": "Kidou Senshi Gundam - Ichinen Sensou (Japan) / SLPS-25478 / PS2",
+ "assets": [
+  "Gundam_One_Year_War_PS2_KO_v1.0.xdelta",
+  "SLPS-25478_8AD46A5B.pnach"
+ ],
+ "xdelta_options": "xdelta3 -e -0 -S none (no compression)",
+ "patch": {
+  "size": 946395018,
+  "md5": "a0b0e4505ada385dcaa2ef4b5ef2138d",
+  "sha256": "671504a75d79608f7b4da6b3acc635437d266f66077f37cfe4159dc5bdd9bdc3"
+ },
+ "src": {
+  "size": 4598824960,
+  "md5": "091b8f6ed0f45507d733925064c9ce9a",
+  "sha256": "2eac2af3c78b745e3ac7aaf3c51d53056c32d4870bed2ed2b52ee5b7e00f3dc0"
+ },
+ "out": {
+  "size": 4598824960,
+  "md5": "d1da47cf79b509008f9108399b4c752d",
+  "sha256": "5b0a94782bc4e6fba14d919bea88ec9027f88082b8d564458f5a5aeedb514621"
+ },
+ "crc": "8AD46A5B"
+}
